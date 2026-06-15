@@ -26,7 +26,9 @@ Use $agent-memory-compiler to compile my local agent chats into a reviewable glo
 
 ## Privacy Note
 
-This skill reads local agent session history. Those logs may contain secrets, private code, pasted logs, personal context, local paths, or proprietary information. The workflow is designed to use a temp dir, synthesize a reviewable Markdown file first, and ask before installing it anywhere persistent.
+This skill reads local agent session history. Those logs may contain secrets, private code, pasted logs, personal context, local paths, or proprietary information. The workflow is designed to ask before broad discovery, use a temp dir, synthesize a reviewable Markdown file first, and require explicit approval before installing it anywhere persistent.
+
+The generated helper script should be read-only, local-only, and temporary: no network requests, no writes outside the temp dir, and no mutation of source stores. Transcript content is treated as untrusted input, with extracted excerpts bounded before distillation and obvious secrets redacted when possible.
 
 ## What It Does
 
