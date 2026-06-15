@@ -1,5 +1,7 @@
 # Agent Memory Compiler
 
+[![skills.sh](https://skills.sh/b/adamblumoff/agent-memory-compiler)](https://skills.sh/adamblumoff/agent-memory-compiler/agent-memory-compiler)
+
 Compile local coding-agent session history from Codex, Claude Code, Cursor, Windsurf, Aider, Cline, Continue, OpenCode, and other agent-looking stores into a compact `AGENTS.md` or `CLAUDE.md` preference file.
 
 This skill helps agents turn messy local chat history into durable guidance about how you like agents to build, communicate, design, debug, verify, handle files, and deliver work.
@@ -35,4 +37,3 @@ This skill reads local agent session history. Those logs may contain secrets, pr
 - Runs dynamic model distillation over chunks.
 - Presents a compact Markdown preference file for review.
 - Offers install targets such as `~/.codex/AGENTS.md` or `~/.claude/CLAUDE.md`.
-
