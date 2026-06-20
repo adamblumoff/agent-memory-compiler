@@ -1,4 +1,0 @@
-interface:
-  display_name: "Agent Memory Compiler"
-  short_description: "Distill agent chats into memory"
-  default_prompt: "Use $agent-memory-compiler to compile my local agent chats into a reviewable global AGENTS.md preference file."

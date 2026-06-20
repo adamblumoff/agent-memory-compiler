@@ -1,0 +1,4 @@
+interface:
+  display_name: "Memory Compiler"
+  short_description: "Compile agent chats into user-specific memory"
+  default_prompt: "Use $memory-compiler to compile my local coding-agent chats into a compact, user-specific AGENTS.md memory draft."
